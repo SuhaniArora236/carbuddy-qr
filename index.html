@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CarBuddy QR - Emergency Assistance Portal</title>
+    <style>
+        :root {
+            --primary-blue: #0056b3;
+            --secondary-blue: #007bff;
+            --bg-color: #f8f9fa;
+            --text-dark: #333;
+            --text-muted: #6c757d;
+            --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+            --button-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            background: #ffffff;
+            padding: 40px 24px;
+            border-radius: 24px;
+            box-shadow: var(--card-shadow);
+            text-align: center;
+            position: relative;
+        }
+
+        .prototype-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #ffc107;
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-container {
+            margin-bottom: 30px;
+        }
+
+        .logo-main {
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .logo-zk {
+            max-width: 120px;
+            height: auto;
+            opacity: 0.9;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--primary-blue);
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: var(--text-muted);
+            margin-bottom: 35px;
+        }
+
+        .button-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 18px 24px;
+            background-color: var(--secondary-blue);
+            color: white;
+            text-decoration: none;
+            border-radius: 16px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            box-shadow: var(--button-shadow);
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            text-align: left;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            background-color: var(--primary-blue);
+        }
+
+        .btn-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            width: 32px;
+            text-align: center;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 13px;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+                background-color: #fff; /* Clean white on mobile */
+            }
+            .container {
+                box-shadow: none;
+                padding: 30px 16px;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="prototype-badge">Prototype</div>
+
+        <div class="logo-container">
+            <img src="logo.png" alt="CarBuddy QR Logo" class="logo-main">
+            <br>
+            <img src="ZK logo.webp" alt="Zurich Kotak Logo" class="logo-zk">
+        </div>
+
+        <h1>Emergency Assistance Portal</h1>
+        <p class="subtitle">Prototype for Zurich Kotak Policyholders</p>
+
+        <div class="button-grid">
+            <a href="https://www.zurichkotak.com/network-locator/cashless-garages" target="_blank" class="btn">
+                <span class="btn-icon">🔧</span>
+                Garage Locator
+            </a>
+
+            <a href="https://www.justdial.com/Delhi/Crane-Service-Providers/nct-10146337" target="_blank" class="btn">
+                <span class="btn-icon">🏗️</span>
+                Crane Services
+            </a>
+
+            <a href="https://www.zurichkotak.com/journey/index.html#/motor-claim/motor-claim-registration" target="_blank" class="btn">
+                <span class="btn-icon">📋</span>
+                Register Claim
+            </a>
+
+            <button onclick="showComingSoon()" class="btn">
+                <span class="btn-icon">👨‍⚕️</span>
+                Doctor Consultation
+            </button>
+        </div>
+
+        <div class="footer">
+            Prototype system for emergency use only
+        </div>
+    </div>
+
+    <script>
+        function showComingSoon() {
+            alert("Coming Soon");
+        }
+    </script>
+</body>
+</html>
